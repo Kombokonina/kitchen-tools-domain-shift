@@ -1,0 +1,165 @@
+file,true,pred,confidence,light,background,angle,item,cause
+images/fork_lamp_2.jpg,fork,spatula,0.409,lamp,clutter,side,fork,background
+images/fork_lamp_5.jpg,fork,grater,0.302,lamp,mat,far,fork,angle
+images/fork_lamp_6.jpg,fork,knife,0.445,lamp,board,odd,fork,angle
+images/fork_dim_1.jpg,fork,ladle,0.654,dim,clean,side,fork,light
+images/fork_dim_2.jpg,fork,spoon,0.42,dim,clutter,tilt,fork,look-alike class
+images/fork_dim_3.jpg,fork,knife,0.521,dim,towel,close,fork,background
+images/fork_dim_4.jpg,fork,peeler,0.223,dim,hand,far,fork,light
+images/fork_dim_5.jpg,fork,spatula,0.845,dim,mat,odd,fork,light
+images/fork_flash_2.jpg,fork,spoon,0.61,flash,clutter,close,fork,look-alike class
+images/fork_flash_3.jpg,fork,ladle,0.337,flash,towel,far,fork,angle
+images/fork_flash_5.jpg,fork,tongs,0.196,flash,mat,top,fork,other
+images/fork_flash_6.jpg,fork,knife,0.612,flash,board,side,fork,angle
+images/fork_dusk_1.jpg,fork,spatula,0.487,dusk,clean,odd,fork,light
+images/fork_dusk_2.jpg,fork,spoon,0.261,dusk,clutter,top,fork,light
+images/fork_dusk_3.jpg,fork,knife,0.26,dusk,towel,side,fork,light
+images/fork_dusk_4.jpg,fork,peeler,0.302,dusk,hand,tilt,fork,light
+images/fork_dusk_5.jpg,fork,spoon,0.637,dusk,mat,close,fork,light
+images/fork_dusk_6.jpg,fork,spatula,0.351,dusk,board,far,fork,light
+images/garlic_press_lamp_2.jpg,garlic_press,grater,0.657,lamp,clutter,side,garlic_press,background
+images/garlic_press_lamp_3.jpg,garlic_press,grater,0.261,lamp,towel,tilt,garlic_press,background
+images/garlic_press_lamp_4.jpg,garlic_press,scissors,0.389,lamp,hand,close,garlic_press,background
+images/garlic_press_lamp_5.jpg,garlic_press,grater,0.27,lamp,mat,far,garlic_press,angle
+images/garlic_press_lamp_6.jpg,garlic_press,spatula,0.852,lamp,board,odd,garlic_press,angle
+images/garlic_press_dim_1.jpg,garlic_press,grater,0.683,dim,clean,side,garlic_press,light
+images/garlic_press_dim_2.jpg,garlic_press,scissors,0.28,dim,clutter,tilt,garlic_press,background
+images/garlic_press_dim_3.jpg,garlic_press,ladle,0.61,dim,towel,close,garlic_press,light
+images/garlic_press_dim_5.jpg,garlic_press,spatula,0.354,dim,mat,odd,garlic_press,light
+images/garlic_press_dim_6.jpg,garlic_press,spatula,0.216,dim,board,top,garlic_press,light
+images/garlic_press_flash_1.jpg,garlic_press,peeler,0.321,flash,clean,tilt,garlic_press,other
+images/garlic_press_flash_2.jpg,garlic_press,spoon,0.502,flash,clutter,close,garlic_press,angle
+images/garlic_press_flash_3.jpg,garlic_press,ladle,0.285,flash,towel,far,garlic_press,angle
+images/garlic_press_flash_4.jpg,garlic_press,grater,0.965,flash,hand,odd,garlic_press,angle
+images/garlic_press_flash_5.jpg,garlic_press,grater,0.265,flash,mat,top,garlic_press,other
+images/garlic_press_flash_6.jpg,garlic_press,knife,0.361,flash,board,side,garlic_press,other
+images/garlic_press_dusk_2.jpg,garlic_press,spoon,0.576,dusk,clutter,top,garlic_press,light
+images/garlic_press_dusk_3.jpg,garlic_press,peeler,0.379,dusk,towel,side,garlic_press,light
+images/garlic_press_dusk_4.jpg,garlic_press,peeler,0.309,dusk,hand,tilt,garlic_press,light
+images/garlic_press_dusk_5.jpg,garlic_press,fork,0.31,dusk,mat,close,garlic_press,light
+images/garlic_press_dusk_6.jpg,garlic_press,spatula,0.468,dusk,board,far,garlic_press,light
+images/grater_dusk_1.jpg,grater,spatula,0.772,dusk,clean,odd,steel,light
+images/grater_dusk_6.jpg,grater,spatula,0.468,dusk,board,far,dark_gray,light
+images/knife_lamp_1.jpg,knife,spatula,0.607,lamp,clean,top,curved_wood,other
+images/knife_lamp_2.jpg,knife,grater,0.307,lamp,clutter,side,black_3rivet,background
+images/knife_lamp_4.jpg,knife,scissors,0.513,lamp,hand,close,curved_wood,background
+images/knife_lamp_5.jpg,knife,spatula,0.316,lamp,mat,far,black_3rivet,angle
+images/knife_lamp_6.jpg,knife,spatula,0.977,lamp,board,odd,black_serrated,angle
+images/knife_dim_1.jpg,knife,ladle,0.395,dim,clean,side,black_serrated,light
+images/knife_dim_2.jpg,knife,scissors,0.325,dim,clutter,tilt,curved_wood,look-alike class
+images/knife_dim_4.jpg,knife,spatula,0.263,dim,hand,far,black_serrated,light
+images/knife_dim_5.jpg,knife,spatula,0.934,dim,mat,odd,curved_wood,light
+images/knife_flash_1.jpg,knife,spatula,0.526,flash,clean,tilt,black_3rivet,other
+images/knife_flash_3.jpg,knife,ladle,0.38,flash,towel,far,curved_wood,angle
+images/knife_flash_4.jpg,knife,scissors,0.684,flash,hand,odd,black_3rivet,look-alike class
+images/knife_flash_5.jpg,knife,scissors,0.208,flash,mat,top,black_serrated,look-alike class
+images/knife_dusk_1.jpg,knife,spatula,0.723,dusk,clean,odd,curved_wood,light
+images/knife_dusk_2.jpg,knife,spatula,0.256,dusk,clutter,top,black_3rivet,light
+images/knife_dusk_3.jpg,knife,spatula,0.553,dusk,towel,side,black_serrated,light
+images/knife_dusk_4.jpg,knife,scissors,0.693,dusk,hand,tilt,curved_wood,look-alike class
+images/knife_dusk_5.jpg,knife,spatula,0.482,dusk,mat,close,black_3rivet,light
+images/knife_dusk_6.jpg,knife,spatula,0.5,dusk,board,far,black_serrated,light
+images/ladle_lamp_1.jpg,ladle,spoon,0.667,lamp,clean,top,ladle,look-alike class
+images/ladle_lamp_2.jpg,ladle,spatula,0.437,lamp,clutter,side,ladle,look-alike class
+images/ladle_lamp_3.jpg,ladle,spoon,0.975,lamp,towel,tilt,ladle,look-alike class
+images/ladle_lamp_4.jpg,ladle,spatula,0.525,lamp,hand,close,ladle,look-alike class
+images/ladle_lamp_5.jpg,ladle,spatula,0.35,lamp,mat,far,ladle,look-alike class
+images/ladle_lamp_6.jpg,ladle,spatula,0.779,lamp,board,odd,ladle,angle
+images/ladle_dim_1.jpg,ladle,spoon,0.389,dim,clean,side,ladle,look-alike class
+images/ladle_dim_2.jpg,ladle,spatula,0.478,dim,clutter,tilt,ladle,look-alike class
+images/ladle_dim_3.jpg,ladle,spoon,0.647,dim,towel,close,ladle,look-alike class
+images/ladle_dim_4.jpg,ladle,spoon,0.645,dim,hand,far,ladle,look-alike class
+images/ladle_dim_5.jpg,ladle,spatula,0.422,dim,mat,odd,ladle,look-alike class
+images/ladle_dim_6.jpg,ladle,spoon,0.597,dim,board,top,ladle,look-alike class
+images/ladle_flash_1.jpg,ladle,spatula,0.713,flash,clean,tilt,ladle,look-alike class
+images/ladle_flash_2.jpg,ladle,spoon,0.782,flash,clutter,close,ladle,look-alike class
+images/ladle_flash_3.jpg,ladle,spoon,0.932,flash,towel,far,ladle,look-alike class
+images/ladle_flash_4.jpg,ladle,spoon,0.623,flash,hand,odd,ladle,look-alike class
+images/ladle_flash_5.jpg,ladle,rolling_pin,0.481,flash,mat,top,ladle,other
+images/ladle_flash_6.jpg,ladle,spatula,0.416,flash,board,side,ladle,look-alike class
+images/ladle_dusk_1.jpg,ladle,spatula,0.601,dusk,clean,odd,ladle,look-alike class
+images/ladle_dusk_2.jpg,ladle,spatula,0.421,dusk,clutter,top,ladle,look-alike class
+images/ladle_dusk_3.jpg,ladle,spatula,0.298,dusk,towel,side,ladle,look-alike class
+images/ladle_dusk_4.jpg,ladle,spatula,0.473,dusk,hand,tilt,ladle,look-alike class
+images/ladle_dusk_5.jpg,ladle,spoon,0.546,dusk,mat,close,ladle,look-alike class
+images/ladle_dusk_6.jpg,ladle,spatula,0.827,dusk,board,far,ladle,look-alike class
+images/peeler_lamp_1.jpg,peeler,scissors,0.571,lamp,clean,top,y_peeler,other
+images/peeler_lamp_3.jpg,peeler,scissors,0.376,lamp,towel,tilt,y_peeler,background
+images/peeler_lamp_5.jpg,peeler,grater,0.318,lamp,mat,far,y_peeler,angle
+images/peeler_lamp_6.jpg,peeler,knife,0.446,lamp,board,odd,straight,look-alike class
+images/peeler_dim_1.jpg,peeler,spoon,0.179,dim,clean,side,straight,light
+images/peeler_dim_2.jpg,peeler,spatula,0.433,dim,clutter,tilt,y_peeler,light
+images/peeler_dim_3.jpg,peeler,knife,0.409,dim,towel,close,straight,look-alike class
+images/peeler_dim_4.jpg,peeler,spatula,0.361,dim,hand,far,y_peeler,light
+images/peeler_dim_5.jpg,peeler,spatula,0.487,dim,mat,odd,straight,light
+images/peeler_dim_6.jpg,peeler,spatula,0.653,dim,board,top,y_peeler,light
+images/peeler_flash_2.jpg,peeler,scissors,0.339,flash,clutter,close,y_peeler,angle
+images/peeler_flash_3.jpg,peeler,knife,0.469,flash,towel,far,straight,look-alike class
+images/peeler_flash_5.jpg,peeler,scissors,0.284,flash,mat,top,straight,other
+images/peeler_flash_6.jpg,peeler,spatula,0.731,flash,board,side,y_peeler,other
+images/peeler_dusk_1.jpg,peeler,spatula,0.881,dusk,clean,odd,y_peeler,light
+images/peeler_dusk_2.jpg,peeler,knife,0.404,dusk,clutter,top,straight,look-alike class
+images/peeler_dusk_3.jpg,peeler,knife,0.339,dusk,towel,side,y_peeler,look-alike class
+images/peeler_dusk_4.jpg,peeler,scissors,0.651,dusk,hand,tilt,straight,background
+images/peeler_dusk_5.jpg,peeler,spatula,0.397,dusk,mat,close,y_peeler,light
+images/rolling_pin_lamp_1.jpg,rolling_pin,spatula,0.498,lamp,clean,top,blue_silicone,other
+images/rolling_pin_lamp_5.jpg,rolling_pin,grater,0.312,lamp,mat,far,blue_silicone,angle
+images/rolling_pin_lamp_6.jpg,rolling_pin,spatula,0.613,lamp,board,odd,wood,angle
+images/rolling_pin_dim_5.jpg,rolling_pin,spatula,0.575,dim,mat,odd,wood,light
+images/rolling_pin_dim_6.jpg,rolling_pin,spatula,0.871,dim,board,top,blue_silicone,light
+images/rolling_pin_flash_2.jpg,rolling_pin,spatula,0.493,flash,clutter,close,blue_silicone,angle
+images/rolling_pin_flash_3.jpg,rolling_pin,spoon,0.318,flash,towel,far,wood,angle
+images/rolling_pin_flash_4.jpg,rolling_pin,peeler,0.385,flash,hand,odd,blue_silicone,angle
+images/rolling_pin_dusk_1.jpg,rolling_pin,knife,0.383,dusk,clean,odd,blue_silicone,light
+images/rolling_pin_dusk_5.jpg,rolling_pin,spatula,0.512,dusk,mat,close,blue_silicone,light
+images/rolling_pin_dusk_6.jpg,rolling_pin,spatula,0.418,dusk,board,far,wood,light
+images/scissors_lamp_5.jpg,scissors,spatula,0.483,lamp,mat,far,scissors,angle
+images/scissors_lamp_6.jpg,scissors,spatula,0.937,lamp,board,odd,scissors,angle
+images/scissors_dim_5.jpg,scissors,spatula,0.805,dim,mat,odd,scissors,light
+images/scissors_dusk_1.jpg,scissors,spatula,0.225,dusk,clean,odd,scissors,light
+images/scissors_dusk_6.jpg,scissors,spatula,0.598,dusk,board,far,scissors,light
+images/spatula_lamp_2.jpg,spatula,peeler,0.374,lamp,clutter,side,yellow_blue,background
+images/spatula_lamp_3.jpg,spatula,spoon,0.802,lamp,towel,tilt,green_silicone,look-alike class
+images/spatula_dim_1.jpg,spatula,spoon,0.381,dim,clean,side,green_silicone,look-alike class
+images/spatula_dim_3.jpg,spatula,spoon,0.944,dim,towel,close,yellow_blue,look-alike class
+images/spatula_dim_4.jpg,spatula,spoon,0.7,dim,hand,far,green_silicone,look-alike class
+images/spatula_dim_6.jpg,spatula,spoon,0.416,dim,board,top,yellow_blue,look-alike class
+images/spatula_flash_1.jpg,spatula,spoon,0.625,flash,clean,tilt,yellow_blue,look-alike class
+images/spatula_flash_2.jpg,spatula,spoon,0.911,flash,clutter,close,green_silicone,look-alike class
+images/spatula_flash_3.jpg,spatula,spoon,0.523,flash,towel,far,gray_slotted,look-alike class
+images/spatula_flash_4.jpg,spatula,spoon,0.913,flash,hand,odd,yellow_blue,look-alike class
+images/spatula_flash_5.jpg,spatula,scissors,0.322,flash,mat,top,green_silicone,other
+images/spatula_dusk_2.jpg,spatula,spoon,0.412,dusk,clutter,top,yellow_blue,look-alike class
+images/spatula_dusk_5.jpg,spatula,spoon,0.562,dusk,mat,close,yellow_blue,look-alike class
+images/spoon_lamp_2.jpg,spoon,ladle,0.775,lamp,clutter,side,teaspoon,look-alike class
+images/spoon_lamp_5.jpg,spoon,grater,0.321,lamp,mat,far,teaspoon,angle
+images/spoon_lamp_6.jpg,spoon,spatula,0.873,lamp,board,odd,gray_serving_spoon,look-alike class
+images/spoon_dim_1.jpg,spoon,spatula,0.293,dim,clean,side,gray_serving_spoon,look-alike class
+images/spoon_dim_3.jpg,spoon,ladle,0.842,dim,towel,close,teaspoon,look-alike class
+images/spoon_dim_4.jpg,spoon,ladle,0.272,dim,hand,far,gray_serving_spoon,look-alike class
+images/spoon_flash_5.jpg,spoon,rolling_pin,0.453,flash,mat,top,gray_serving_spoon,other
+images/spoon_flash_6.jpg,spoon,knife,0.376,flash,board,side,tablespoon,angle
+images/spoon_dusk_1.jpg,spoon,spatula,0.533,dusk,clean,odd,tablespoon,look-alike class
+images/spoon_dusk_3.jpg,spoon,spatula,0.417,dusk,towel,side,gray_serving_spoon,look-alike class
+images/spoon_dusk_6.jpg,spoon,spatula,0.758,dusk,board,far,gray_serving_spoon,look-alike class
+images/tongs_lamp_2.jpg,tongs,spatula,0.606,lamp,clutter,side,red_metal,look-alike class
+images/tongs_lamp_3.jpg,tongs,knife,0.312,lamp,towel,tilt,steel_pointed,background
+images/tongs_lamp_4.jpg,tongs,scissors,0.324,lamp,hand,close,green,look-alike class
+images/tongs_lamp_5.jpg,tongs,spatula,0.402,lamp,mat,far,red_metal,look-alike class
+images/tongs_lamp_6.jpg,tongs,knife,0.559,lamp,board,odd,steel_pointed,angle
+images/tongs_dim_1.jpg,tongs,scissors,0.71,dim,clean,side,steel_pointed,look-alike class
+images/tongs_dim_3.jpg,tongs,knife,0.853,dim,towel,close,red_metal,light
+images/tongs_dim_4.jpg,tongs,scissors,0.402,dim,hand,far,steel_pointed,look-alike class
+images/tongs_dim_5.jpg,tongs,spatula,0.799,dim,mat,odd,green,look-alike class
+images/tongs_dim_6.jpg,tongs,spatula,0.75,dim,board,top,red_metal,look-alike class
+images/tongs_flash_2.jpg,tongs,scissors,0.184,flash,clutter,close,steel_pointed,look-alike class
+images/tongs_flash_3.jpg,tongs,scissors,0.439,flash,towel,far,green,look-alike class
+images/tongs_flash_4.jpg,tongs,spatula,0.481,flash,hand,odd,red_metal,look-alike class
+images/tongs_flash_5.jpg,tongs,spatula,0.238,flash,mat,top,steel_pointed,look-alike class
+images/tongs_flash_6.jpg,tongs,scissors,0.252,flash,board,side,green,look-alike class
+images/tongs_dusk_1.jpg,tongs,spatula,0.34,dusk,clean,odd,green,look-alike class
+images/tongs_dusk_2.jpg,tongs,spatula,0.261,dusk,clutter,top,red_metal,look-alike class
+images/tongs_dusk_3.jpg,tongs,spatula,0.434,dusk,towel,side,steel_pointed,look-alike class
+images/tongs_dusk_4.jpg,tongs,scissors,0.5,dusk,hand,tilt,green,background
+images/tongs_dusk_5.jpg,tongs,spatula,0.729,dusk,mat,close,red_metal,light
+images/tongs_dusk_6.jpg,tongs,grater,0.34,dusk,board,far,steel_pointed,light

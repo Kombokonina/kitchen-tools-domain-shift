@@ -2,8 +2,10 @@
 
 - in --group, takes the run with the best validation macro-F1 (not the phone score)
 - results/errors_<run>.csv: every wrong phone photo with a suggested cause
-  (edit the 'cause' column by hand and save it as results/error_causes.csv to override)
+- results/error_causes.csv (written by hand, columns file, cause, note): errors checked by eye;
+  if it exists, the gallery shows only these, with their checked cause
 - figures/failure_gallery.png: errors grouped by cause
+- figures/breakdown.png: phone accuracy by light, view, background and class
 - results/breakdown.csv: phone accuracy by light, background, view and class for every group (seeds averaged)
 - figures/confusion_<run>.png
 
@@ -52,6 +54,32 @@ def suggest_cause(true, pred, meta):
     return "other"
 
 
+ORDER = {"light": ["lamp", "dim", "flash", "dusk"], "angle": ["top", "tilt", "side", "close", "far", "odd"],
+         "background": ["clean", "clutter", "towel", "hand", "mat", "board"], "label": CLASSES}
+COLORS = {"scratch_main": "#f47230", "resnet18_main": "#257de0", "resnet18_strongaug": "#00b894"}
+
+
+def breakdown_figure(breakdown):
+    groups = [g for g in COLORS if any(k[0] == g for k in breakdown)]
+    fig, axes = plt.subplots(1, 4, figsize=(20, 4.2), gridspec_kw={"width_ratios": [4, 6, 6, 11]})
+    for ax, (factor, values) in zip(axes, ORDER.items()):
+        x = np.arange(len(values))
+        width = 0.8 / len(groups)
+        for k, g in enumerate(groups):
+            ys = [np.mean(breakdown[(g, factor, v)]) for v in values]
+            ax.bar(x - 0.4 + width * (k + 0.5), ys, width * 0.9, color=COLORS[g], label=g)
+        ax.axhline(1 / len(CLASSES), color="#9c9c9c", lw=0.8, ls="--")
+        ax.set_xticks(x, values, rotation=45 if factor == "label" else 0, ha="right" if factor == "label" else "center")
+        ax.set_ylim(0, 1)
+        ax.set_title(f"phone accuracy by {'view' if factor == 'angle' else 'class' if factor == 'label' else factor}")
+        ax.grid(axis="y", alpha=0.3)
+    axes[0].set_ylabel("accuracy (mean of 3 seeds)")
+    axes[0].legend(fontsize=8, loc="upper right")
+    fig.tight_layout()
+    fig.savefig("figures/breakdown.png", dpi=130)
+    plt.close(fig)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--group", default="resnet18_main")
@@ -91,6 +119,9 @@ def main():
     override = {}
     if Path("results/error_causes.csv").exists():
         override = {r["file"]: r["cause"] for r in csv.DictReader(open("results/error_causes.csv", encoding="utf-8"))}
+        unknown = set(override) - {files[i] for i in np.nonzero(pred != y)[0]}
+        if unknown:
+            raise SystemExit(f"error_causes.csv lists photos that are not errors of {run}: {sorted(unknown)[:3]}")
     errors = []
     for i in np.nonzero(pred != y)[0]:
         f = files[i]
@@ -106,7 +137,8 @@ def main():
     print(f"{run}: {len(errors)} errors out of {len(y)} phone photos")
 
     by_cause = defaultdict(list)
-    for e in sorted(errors, key=lambda e: -e["confidence"]):
+    shown = [e for e in errors if e["file"] in override] if override else errors
+    for e in sorted(shown, key=lambda e: -e["confidence"]):
         by_cause[e["cause"]].append(e)
     rows = [c for c in CAUSES if by_cause[c]]
     if rows:
@@ -129,6 +161,8 @@ def main():
         fig.tight_layout()
         fig.savefig("figures/failure_gallery.png", dpi=120)
         plt.close(fig)
+
+    breakdown_figure(breakdown)
 
     k = len(CLASSES)
     cm = np.bincount(y * k + pred, minlength=k * k).reshape(k, k)

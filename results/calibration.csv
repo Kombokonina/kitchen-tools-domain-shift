@@ -1,0 +1,10 @@
+run_id,group,temperature,val_ece_before,val_ece_after,phone_ece_before,phone_ece_after,val_nll_before,val_nll_after,phone_nll_before,phone_nll_after
+resnet18_main_s0,resnet18_main,1.33,0.1036,0.1084,0.2952,0.2019,1.0635,1.0198,2.4775,2.1461
+resnet18_main_s1,resnet18_main,1.42,0.1342,0.1053,0.289,0.1864,1.0572,0.9889,2.3674,2.0019
+resnet18_main_s2,resnet18_main,0.869,0.141,0.111,0.1418,0.1702,1.106,1.0968,1.8397,1.9008
+resnet18_strongaug_s0,resnet18_strongaug,1.151,0.0742,0.0747,0.2384,0.183,1.0262,1.016,2.0725,1.9574
+resnet18_strongaug_s1,resnet18_strongaug,1.283,0.1143,0.0988,0.2592,0.1884,0.9122,0.8802,2.1919,1.9483
+resnet18_strongaug_s2,resnet18_strongaug,1.071,0.0972,0.1071,0.2158,0.1944,0.9144,0.9123,2.0955,2.0339
+scratch_main_s0,scratch_main,2.023,0.1203,0.1299,0.1508,0.0391,2.3472,2.2406,2.6896,2.4361
+scratch_main_s1,scratch_main,1.86,0.0784,0.1296,0.2379,0.1059,2.2446,2.1017,2.9792,2.5396
+scratch_main_s2,scratch_main,2.2,0.1222,0.1073,0.2024,0.0929,2.377,2.1774,3.1626,2.568

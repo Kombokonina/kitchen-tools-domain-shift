@@ -1,0 +1,5 @@
+{
+  "resnet18_main": "resnet18_main_s0",
+  "resnet18_strongaug": "resnet18_strongaug_s2",
+  "scratch_main": "scratch_main_s1"
+}

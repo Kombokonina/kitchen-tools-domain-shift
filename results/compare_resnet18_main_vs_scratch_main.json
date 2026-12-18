@@ -1,0 +1,68 @@
+{
+  "a": "resnet18_main",
+  "b": "scratch_main",
+  "rounds": 10000,
+  "n_val": 175,
+  "n_phone": 264,
+  "groups": {
+    "resnet18_main": {
+      "runs": [
+        "resnet18_main_s0",
+        "resnet18_main_s1",
+        "resnet18_main_s2"
+      ],
+      "val_macro_f1_per_seed": [
+        0.6092,
+        0.5831,
+        0.5738
+      ],
+      "phone_macro_f1_per_seed": [
+        0.3604,
+        0.3671,
+        0.3432
+      ],
+      "val_mean": 0.5887,
+      "val_sd": 0.0184,
+      "phone_mean": 0.3569,
+      "phone_sd": 0.0123,
+      "drop_point": 0.2318,
+      "drop_ci95": [
+        0.1551,
+        0.3002
+      ]
+    },
+    "scratch_main": {
+      "runs": [
+        "scratch_main_s0",
+        "scratch_main_s1",
+        "scratch_main_s2"
+      ],
+      "val_macro_f1_per_seed": [
+        0.2657,
+        0.3636,
+        0.2732
+      ],
+      "phone_macro_f1_per_seed": [
+        0.1352,
+        0.1167,
+        0.1089
+      ],
+      "val_mean": 0.3008,
+      "val_sd": 0.0545,
+      "phone_mean": 0.1203,
+      "phone_sd": 0.0135,
+      "drop_point": 0.1805,
+      "drop_ci95": [
+        0.1234,
+        0.2338
+      ]
+    }
+  },
+  "phone_diff_a_minus_b": {
+    "point": 0.2366,
+    "ci95": [
+      0.1867,
+      0.2815
+    ]
+  }
+}

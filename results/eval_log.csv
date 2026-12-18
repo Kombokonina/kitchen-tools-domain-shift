@@ -1,0 +1,10 @@
+time,run_id,split,n,macro_f1,accuracy,git_commit
+2026-12-18 23:43,resnet18_main_s0,phone,264,0.3604,0.3788,3c768fd
+2026-12-18 23:43,resnet18_main_s1,phone,264,0.3671,0.3864,3c768fd
+2026-12-18 23:43,resnet18_main_s2,phone,264,0.3432,0.3561,3c768fd
+2026-12-18 23:43,resnet18_strongaug_s0,phone,264,0.3914,0.3977,3c768fd
+2026-12-18 23:43,resnet18_strongaug_s1,phone,264,0.3979,0.4167,3c768fd
+2026-12-18 23:43,resnet18_strongaug_s2,phone,264,0.3879,0.4015,3c768fd
+2026-12-18 23:43,scratch_main_s0,phone,264,0.1352,0.1439,3c768fd
+2026-12-18 23:43,scratch_main_s1,phone,264,0.1167,0.1288,3c768fd
+2026-12-18 23:43,scratch_main_s2,phone,264,0.1089,0.1174,3c768fd

@@ -1,0 +1,68 @@
+{
+  "a": "resnet18_strongaug",
+  "b": "resnet18_main",
+  "rounds": 10000,
+  "n_val": 175,
+  "n_phone": 264,
+  "groups": {
+    "resnet18_strongaug": {
+      "runs": [
+        "resnet18_strongaug_s0",
+        "resnet18_strongaug_s1",
+        "resnet18_strongaug_s2"
+      ],
+      "val_macro_f1_per_seed": [
+        0.5882,
+        0.6519,
+        0.6758
+      ],
+      "phone_macro_f1_per_seed": [
+        0.3914,
+        0.3979,
+        0.3879
+      ],
+      "val_mean": 0.6386,
+      "val_sd": 0.0453,
+      "phone_mean": 0.3924,
+      "phone_sd": 0.0051,
+      "drop_point": 0.2462,
+      "drop_ci95": [
+        0.1655,
+        0.3181
+      ]
+    },
+    "resnet18_main": {
+      "runs": [
+        "resnet18_main_s0",
+        "resnet18_main_s1",
+        "resnet18_main_s2"
+      ],
+      "val_macro_f1_per_seed": [
+        0.6092,
+        0.5831,
+        0.5738
+      ],
+      "phone_macro_f1_per_seed": [
+        0.3604,
+        0.3671,
+        0.3432
+      ],
+      "val_mean": 0.5887,
+      "val_sd": 0.0184,
+      "phone_mean": 0.3569,
+      "phone_sd": 0.0123,
+      "drop_point": 0.2318,
+      "drop_ci95": [
+        0.1551,
+        0.3002
+      ]
+    }
+  },
+  "phone_diff_a_minus_b": {
+    "point": 0.0355,
+    "ci95": [
+      0.0074,
+      0.064
+    ]
+  }
+}

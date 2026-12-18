@@ -1,0 +1,10 @@
+run_id,group,threshold,val_coverage,val_selective_acc,phone_coverage,phone_selective_acc,phone_full_acc,val_aurc,phone_aurc
+resnet18_main_s0,resnet18_main,0.9927,0.046,1.0,0.008,1.0,0.379,0.1482,0.4217
+resnet18_main_s1,resnet18_main,0.9954,0.017,1.0,0.008,1.0,0.386,0.1603,0.3977
+resnet18_main_s2,resnet18_main,0.9541,0.074,1.0,0.083,0.955,0.356,0.2054,0.4008
+resnet18_strongaug_s0,resnet18_strongaug,0.9948,0.023,1.0,0.015,1.0,0.398,0.1576,0.3886
+resnet18_strongaug_s1,resnet18_strongaug,0.9888,0.074,1.0,0.053,0.929,0.417,0.1218,0.3811
+resnet18_strongaug_s2,resnet18_strongaug,0.997,0.029,1.0,0.019,0.8,0.402,0.1305,0.403
+scratch_main_s0,scratch_main,1.0,0.0,nan,0.0,nan,0.144,0.7291,0.8419
+scratch_main_s1,scratch_main,0.9273,0.006,1.0,0.0,nan,0.129,0.5754,0.8443
+scratch_main_s2,scratch_main,0.9607,0.006,1.0,0.0,nan,0.117,0.6803,0.8315
