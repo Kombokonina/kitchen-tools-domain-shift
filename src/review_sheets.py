@@ -3,6 +3,7 @@
 Usage:
     python src/review_sheets.py
     python src/review_sheets.py --new-only   # only images that are not on earlier sheets
+    python src/review_sheets.py --kept       # only images NOT in drop.txt, to check the final set
 Writes data/review/<class>_<n>.jpg and index.csv (sheet, number on the sheet, file). Bad images are then listed in data/review/drop.txt
 (one path per line, like tongs/wc_1234.jpg).
 """
@@ -32,6 +33,7 @@ def main():
     ap.add_argument("--rows", type=int, default=8)
     ap.add_argument("--size", type=int, default=130)
     ap.add_argument("--new-only", action="store_true")
+    ap.add_argument("--kept", action="store_true")
     args = ap.parse_args()
 
     raw, out = Path(args.raw), Path(args.out)
@@ -42,6 +44,11 @@ def main():
     if args.new_only and index_path.exists():
         seen = {r["file"] for r in csv.DictReader(open(index_path, encoding="utf-8"))}
     prefix = "new_" if args.new_only else ""
+    if args.kept:
+        drop_path = out / "drop.txt"
+        dropped = {line.split("#")[0].strip() for line in open(drop_path, encoding="utf-8")} if drop_path.exists() else set()
+        rows = [r for r in rows if r["file"] not in dropped]
+        seen, prefix = set(), "kept_"
     index = []
     per_sheet = args.cols * args.rows
     T = args.size
@@ -62,6 +69,8 @@ def main():
                 index.append({"sheet": name, "n": s + i, "class": cls, "file": f})
             sheet.save(out / f"{name}.jpg", quality=85)
         print(f"{cls:14s} {len(files)} images")
+    if args.kept:
+        return
     new_file = not (args.new_only and index_path.exists())
     with open(index_path, "w" if new_file else "a", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=["sheet", "n", "class", "file"])

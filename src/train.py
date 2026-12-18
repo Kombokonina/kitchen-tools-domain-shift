@@ -118,6 +118,7 @@ def main():
         "img_size": args.img_size, "notes": args.notes,
         "command": "python src/train.py " + " ".join(sys.argv[1:]), "status": "failed",
     }
+    print(f"run {run_id} on {log['gpu']}")
     start = time.time()
     try:
         set_seed(args.seed)

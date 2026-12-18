@@ -99,7 +99,12 @@ Exact duplicates and images found under two different classes were removed. Near
 images by the same author and numbered series with the same title (for example one museum's catalog photos)
 form groups. A group is never split between train and val, and at most 15 images per group and class are kept.
 The split is about 80% train / 20% val, with roughly the same class balance in both (StratifiedGroupKFold).
-`leakage_check.txt` checks that no web image is a copy of a test photo.
+`leakage_check.txt` checks that no web image is a copy of a test photo. It flagged one pair
+(pHash distance 8): a test photo of a rolling pin and a museum photo of a ladle. Checked by eye, they are
+different pictures, so there is no leak.
+
+After the manual check and cleaning: 876 web images, 701 train and 175 val.
+The smallest classes are garlic press (21 images, 3 in val) and tongs (33, 6 in val).
 
 Openverse was tried first (`src/fetch_openverse.py`), but its API blocked anonymous requests for 24 hours
 after 10 calls, so those images are not used.

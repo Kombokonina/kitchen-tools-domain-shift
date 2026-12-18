@@ -1,0 +1,3 @@
+web images: 876, test photos: 264, threshold: pHash distance <= 10
+rolling_pin_lamp_2.jpg  ladle/wc_98073338.jpg  distance=8
+pairs found: 1
