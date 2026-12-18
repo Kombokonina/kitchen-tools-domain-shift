@@ -1,0 +1,15 @@
+# Versions used for the results (Python 3.13).
+# PyTorch is installed from the PyTorch site, see HOW_TO_RUN.md:
+#   GPU (training PC): --index-url https://download.pytorch.org/whl/cu128
+#   CPU only (laptop): --index-url https://download.pytorch.org/whl/cpu
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.5.5
+pillow==13.0.0
+pillow-heif==1.9.0
+matplotlib==3.11.2
+scikit-learn==1.10.0
+scipy==1.18.1
+imagehash==5.0.3
+PyWavelets==1.10.0
+requests==2.34.2

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw/
+data/review/*.jpg
+runs/**/*.pt
+*.pt
+.ipynb_checkpoints/

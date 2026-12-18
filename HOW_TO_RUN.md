@@ -1,0 +1,74 @@
+# How to run (Windows, PowerShell)
+
+Run all commands from the repository folder. On the training PC the Python environment
+lives one folder up (`..\.venv`); on another computer see "Laptop setup" at the end.
+
+```
+$py = "..\.venv\Scripts\python.exe"
+```
+
+## Demo (one command)
+
+```
+& $py src\predict.py testset\images\spoon_lamp_1.jpg
+```
+
+Any photo or folder works. The weights are downloaded on first use (link in `weights.json`).
+The model answers "not sure" when its confidence is below the threshold chosen on validation.
+
+## Data
+
+```
+# 1. build the frozen test set from the original phone photos (once, before anything else)
+& $py src\make_testset.py --originals ..\originals
+
+# 2. training images from Wikimedia Commons (about an hour; run again to continue),
+#    then a second pass with other names for garlic press, peeler and tongs
+& $py src\fetch_commons.py
+& $py src\fetch_commons.py --extra
+
+# 3. contact sheets for a manual check; bad images go to data\review\drop.txt
+& $py src\review_sheets.py
+
+# 4. clean, remove duplicates, split train/val, check for copies of test photos
+& $py src\clean_split.py
+```
+
+## Training (validation data only)
+
+```
+foreach ($s in 0,1,2) {
+    & $py src\train.py --model scratch --seed $s
+    & $py src\train.py --model resnet18 --seed $s
+    & $py src\train.py --model resnet18 --seed $s --tag strongaug --strong-aug
+}
+```
+
+Every run goes to `runs\<model>_<tag>_s<seed>\` and gets one line in `experiments.csv`, failed runs too.
+`train.py` never opens the phone test set.
+
+## Final evaluation (once, at the end)
+
+```
+& $py src\evaluate.py --split phone --tags main strongaug   # checks the test set hashes first
+& $py src\calibrate.py                                      # temperature fitted on val
+& $py src\selective.py                                      # threshold chosen on val
+& $py src\bootstrap.py                                      # ResNet-18 vs scratch, 95% CIs
+& $py src\bootstrap.py --a resnet18_strongaug --b resnet18_main
+& $py src\gallery.py                                        # errors, breakdown, confusion matrix
+```
+
+Outputs: `results\`, `figures\` and `runs\*\phone_predictions.csv`.
+
+## Laptop setup (demo only, CPU is enough)
+
+```
+git clone https://github.com/Kombokonina/kitchen-tools-domain-shift
+cd kitchen-tools-domain-shift
+python -m venv .venv
+.venv\Scripts\pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cpu
+.venv\Scripts\pip install -r requirements.txt
+.venv\Scripts\python src\predict.py testset\images
+```
+
+On Linux use `.venv/bin/pip` and `.venv/bin/python`.

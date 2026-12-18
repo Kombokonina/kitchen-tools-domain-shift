@@ -1,0 +1,1 @@
+# one bad image per line, like: tongs/ov_1234.jpg
