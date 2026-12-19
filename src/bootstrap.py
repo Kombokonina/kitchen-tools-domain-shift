@@ -6,6 +6,8 @@
    and takes the difference.
 2. Domain drop of each group: macro-F1 on val minus macro-F1 on phone.
    Each round draws val and phone independently.
+3. Difference of the two drops (A minus B), from the same rounds
+   (added after the first results, to test hypothesis 2 directly).
 The interval is the 2.5 and 97.5 percentiles over the rounds.
 
 Usage:
@@ -82,6 +84,9 @@ def main():
         r["drop_point"] = round(r["val_mean"] - r["phone_mean"], 4)
         r["drop_ci95"] = ci(drops[g])
 
+    result["drop_diff_a_minus_b"] = {"point": round(ga["drop_point"] - gb["drop_point"], 4),
+                                     "ci95": ci(drops[args.a] - drops[args.b])}
+
     Path("results").mkdir(exist_ok=True)
     out = f"results/compare_{args.a}_vs_{args.b}.json"
     json.dump(result, open(out, "w"), indent=2)
@@ -92,6 +97,8 @@ def main():
               f"     {r['drop_point']:.3f} [{r['drop_ci95'][0]:.3f}, {r['drop_ci95'][1]:.3f}]")
     d = result["phone_diff_a_minus_b"]
     print(f"\nphone macro-F1, {args.a} minus {args.b}: {d['point']:.3f}  95% CI [{d['ci95'][0]:.3f}, {d['ci95'][1]:.3f}]")
+    dd = result["drop_diff_a_minus_b"]
+    print(f"drop of {args.a} minus drop of {args.b}: {dd['point']:.3f}  95% CI [{dd['ci95'][0]:.3f}, {dd['ci95'][1]:.3f}]")
     print(f"saved {out}")
 
 

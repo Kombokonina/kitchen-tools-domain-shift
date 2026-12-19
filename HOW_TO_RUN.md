@@ -13,8 +13,10 @@ $py = "..\.venv\Scripts\python.exe"
 & $py src\predict.py testset\images\spoon_lamp_1.jpg
 ```
 
-Any photo or folder works. The weights are downloaded on first use (link in `weights.json`).
-The model answers "not sure" when its confidence is below the threshold chosen on validation.
+Any photo or folder works. The weights are downloaded on first use (link in `weights.json`):
+`resnet18_strongaug_s2`, the run with the best val macro-F1 of all 9 runs.
+All 9 trained models are in the GitHub release `v1.0` (`<run>.pt`; save one as `runs/<run>/best.pt` to use it with `--run <run>`).
+The model answers "not sure" when its confidence is below the threshold chosen on validation; it still shows its top 3 guesses.
 
 ## Data
 

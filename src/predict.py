@@ -52,7 +52,7 @@ def main():
         answer = best if conf >= thr else f"not sure (maybe {best})"
         others = ", ".join(f"{CLASSES[i]} {float(v):.2f}" for v, i in zip(top.values[1:], top.indices[1:]))
         print(f"{path.name}: {answer}  [{best} {conf:.2f}; {others}]")
-    print(f"(model {run_dir.name}, answers only when confidence >= {thr:.2f})")
+    print(f"(model {run_dir.name}; it answers only when confidence >= {thr:.3f}, the threshold chosen on validation)")
 
 
 if __name__ == "__main__":
