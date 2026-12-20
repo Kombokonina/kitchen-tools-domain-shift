@@ -30,10 +30,19 @@ def main():
     ap.add_argument("--threshold", type=float, help="answer only at this confidence or above (default: chosen on val)")
     ap.add_argument("--temperature", type=float, help="default: fitted on val; 1 = no scaling")
     args = ap.parse_args()
+    if args.temperature is not None and args.temperature <= 0:
+        ap.error("--temperature must be above 0")
+    paths = []
+    for p in map(Path, args.images):
+        if not p.exists():
+            ap.error(f"not found: {p}")
+        paths += sorted(f for f in p.iterdir() if f.suffix.lower() in IMAGE_TYPES) if p.is_dir() else [p]
 
     info = json.load(open(ROOT / "weights.json"))
     run = args.run or info["run_id"]
     run_dir = ROOT / "runs" / run
+    if not run_dir.exists():
+        ap.error(f"no run folder runs/{run}")
     if not (run_dir / "best.pt").exists():
         url = info["url"].rsplit("/", 1)[0] + f"/{run}.pt"
         print(f"downloading {url} ...")
@@ -47,9 +56,6 @@ def main():
     thr = val_thr if args.threshold is None else args.threshold
     tf = eval_transform(cfg["img_size"])
 
-    paths = []
-    for p in map(Path, args.images):
-        paths += sorted(f for f in p.iterdir() if f.suffix.lower() in IMAGE_TYPES) if p.is_dir() else [p]
     for path in paths:
         if path.suffix.lower() == ".heic":
             from pillow_heif import register_heif_opener

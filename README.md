@@ -87,6 +87,13 @@ fork, spoon, knife, ladle, spatula, tongs, peeler, grater, rolling_pin, scissors
 - The green silicone spoon-shaped spatula is labeled **spatula**.
 - A one-handled wooden pin (too long for a masher, not a real rolling pin) was not used.
 
+Labeled examples of the hard cases:
+
+| spoon (gray serving spoon) | spatula (green, spoon-shaped) | ladle |
+|---|---|---|
+| <img src="testset/images/spoon_flash_5.jpg" height="150"> | <img src="testset/images/spatula_flash_5.jpg" height="150"> | <img src="testset/images/ladle_lamp_1.jpg" height="150"> |
+| `spoon_flash_5.jpg` | `spatula_flash_5.jpg` | `ladle_lamp_1.jpg` |
+
 ### Known deviations
 
 - The planned daylight batch was shot at dusk instead, because there was too little daylight.
@@ -222,8 +229,13 @@ coverage phone accuracy is far below val accuracy (area under the risk–coverag
   little optimistic and the drop a little overestimated. The phone set was not used for any choice.
 - One kitchen, one phone, one photographer, and only 22 physical items (ladle, scissors and garlic press are one
   item each; the forks are one set). The bootstrap treats the 264 photos as independent, so the intervals describe
-  this test set, not other kitchens or other items.
+  this test set, not other kitchens or other items. They also resample photos, not training runs:
+  the spread between seeds is the ± sd.
 - Val has only 3 garlic press and 6 tongs images, so per-class val numbers for them are very noisy.
+  In about 5% of bootstrap rounds a class is missing from the val sample (almost always garlic press), and
+  macro-F1 then averages over the classes in the sample. Two other rules for this case move the drop intervals
+  by less than 0.005 (`src/f1_rule_check.py`). The phone set always has all 11 classes, so the main comparison
+  does not change.
 - The center crop at test time can cut the ends of long tools.
 
 ## AI use

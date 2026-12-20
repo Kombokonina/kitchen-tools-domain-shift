@@ -25,9 +25,13 @@ def main():
     ap.add_argument("--threshold", type=float, help="default: chosen on val")
     ap.add_argument("--temperature", type=float, help="default: fitted on val; 1 = no scaling")
     args = ap.parse_args()
+    if args.temperature is not None and args.temperature <= 0:
+        ap.error("--temperature must be above 0")
 
     run = args.run or json.load(open(ROOT / "weights.json"))["run_id"]
     run_dir = ROOT / "runs" / run
+    if not run_dir.exists():
+        ap.error(f"no run folder runs/{run}")
     t = args.temperature
     if t is None:
         t = json.load(open(run_dir / "temperature.json"))["temperature"]

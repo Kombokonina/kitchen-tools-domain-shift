@@ -76,6 +76,18 @@ Every run goes to `runs\<model>_<tag>_s<seed>\` and gets one line in `experiment
 
 Outputs: `results\`, `figures\` and `runs\*\phone_predictions.csv`.
 
+## Checks
+
+```
+git log --oneline -- testset/                 # one commit (8ae4f0e): the test set was never changed
+git diff --stat testset-v1 -- testset/        # prints nothing: the files are the same as at the tag
+& $py src\f1_rule_check.py                    # the drop intervals with two other macro-F1 rules
+```
+
+`testset\test_labels.csv` keeps the file name, capture time and SHA-256 of each original photo
+(`original_file`, `taken`, `sha256_original`), so an original can be matched to its copy:
+`certutil -hashfile <photo> SHA256` on Windows, `sha256sum <photo>` on Linux.
+
 ## Laptop setup (demo only, CPU is enough)
 
 ```
